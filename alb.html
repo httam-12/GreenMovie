@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Cá Nhân - Melody Pastel</title>
+    <link rel="stylesheet" href="sstyle.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><h1>🎵 Melody</h1></div>
+        <nav>
+            <a href="iindex.html">Trang Chủ</a>
+            <a href="khampha.html">Khám Phá</a>
+            <a href="alb.html">Cá Nhân</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="profile-header">
+    <div class="profile-left">
+        <div class="avatar-wrapper">
+            <img src="nnp.jpg" alt="Avatar" class="profile-avatar">
+        </div>
+        <div class="profile-text">
+            <h2 class="username">Nguyễn Như Phương <span class="badge">VIP</span></h2>
+            <p class="bio">Yêu những bản Lofi buồn và giai điệu của những cơn mưa. 🎵</p>
+        </div>
+    </div>
+    <div class="profile-right">
+        <button class="edit-btn">⚙️ Chỉnh sửa hồ sơ</button>
+    </div>
+</section>
+<section class="music-stats">
+    <div class="stat-card">
+        <div class="stat-value">2,302</div>
+        <div class="stat-label">Bài hát đã nghe</div>
+    </div>
+
+    <div class="stat-card">
+        <div class="stat-value tier-gold">Vàng</div>
+        <div class="stat-label">Cấp độ thành viên</div>
+        <div class="xp-bar"><div class="xp-progress"></div></div>
+    </div>
+
+    <div class="stat-card top-artists">
+        <div class="artist-pics">
+            <img src="st.jpg" title="Sơn Tùng M-TP">
+            <img src="ct.jpg" title="Captain Boy">
+            <img src="rd.jpg" title="Rhyder">
+        </div>
+        <div class="stat-label">Nghệ sĩ nghe nhiều nhất</div>
+    </div>
+</section>
+<section class="my-library">
+    <div class="liked-songs-section">
+        <h3>❤️ Bài hát đã thích</h3>
+        <div class="song-list">
+            <div class="song-item">
+                <span class="song-rank">01</span>
+                <img src="rd.jpg" class="song-thumb">
+                <div class="song-info">
+                    <span class="song-title">Anh Biết Rồi</span>
+                    <span class="song-artist">Rhyder</span>
+                </div>
+                <span class="song-duration">03:45</span>
+				 <img src="ct.jpg" class="song-thumb">
+                <div class="song-info">
+                    <span class="song-title">Giá Mà Anh</span>
+                    <span class="song-artist">Captain Boy</span>
+                </div>
+                <span class="song-duration">03:23</span>
+                
+            </div>
+            </div>
+    </div>
+
+    <div class="collections-section">
+        <div class="section-header">
+            <h3>📂 Playlist & Album</h3>
+            <button class="add-playlist-btn">+ Tạo Playlist mới</button>
+        </div>
+        
+        <div class="grid-container album-grid">
+            <div class="card playlist-card">
+                <div class="playlist-overlay">20 bài hát</div>
+                <h4>Nhạc học bài</h4>
+                <small>Playlist của tôi</small>
+            </div>
+
+            <div class="card album-saved">
+                <img src="st.jpg" alt="Album">
+                <h4>Chúng Ta Của Hiện Tại</h4>
+                <small>Sơn Tùng MTP</small>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="recently-played">
+    <h3>🎧 Nghe gần đây</h3>
+    <div class="recent-list">
+        <div class="recent-item">
+            <img src="am.jpg" alt="Song">
+            <div class="recent-info">
+                <strong>Từ Thích Thích Thành Thương Thương</strong>
+                <p>Amee • 2 giờ trước</p>
+            </div>
+            <button class="resume-btn">⟳</button>
+        </div>
+        <div class="recent-item">
+            <img src="qh.jpg" alt="Song">
+            <div class="recent-info">
+                <strong>Thủy Triều</strong>
+                <p>Quang Hùng MasterD • 5 giờ trước</p>
+            </div>
+            <button class="resume-btn">⟳</button>
+        </div>
+    </div>
+</section>
+
+<section class="theme-settings">
+    <h3>🎨 Tùy chỉnh giao diện</h3>
+    <div class="settings-grid">
+        
+        <div class="setting-group">
+            <span>Chế độ hiển thị</span>
+            <div class="toggle-container">
+                <button class="mode-btn active" id="mode-light">☀️ Sáng</button>
+                <button class="mode-btn" id="mode-dark">🌙 Tối</button>
+            </div>
+        </div>
+
+        <div class="setting-group">
+            <span>Màu chủ đạo Pastel</span>
+            <div class="color-options">
+                <div class="color-dot purple active" id="theme-purple" title="Tím Pastel"></div>
+                <div class="color-dot pink  active" id="theme-pink" title="Hồng Pastel"></div>
+                <div class="color-dot mint  active" id="theme-mint" title="Xanh Mint"></div>
+            </div>
+        </div>
+
+    </div>
+</section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Melody Pastel Music</p>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>

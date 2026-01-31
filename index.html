@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <meta charset="UTF-8">
+    <title>GreenMovie | Premium Cinema</title>
+	<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Be+Vietnam+Pro:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+	<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+
+    <script>
+      // Cấu hình dự án của bạn (Lấy từ Firebase Console)
+      const firebaseConfig = {
+        apiKey: "AIzaSy...", 
+        authDomain: "greenmovie-xxxxx.firebaseapp.com",
+        projectId: "greenmovie-xxxxx",
+        storageBucket: "greenmovie-xxxxx.appspot.com",
+        messagingSenderId: "xxxxx",
+        appId: "xxxxx"
+      };
+      // Khởi tạo Firebase
+      firebase.initializeApp(firebaseConfig);
+    </script>
+</head>
+<body>
+
+    <header>
+        <h1>GREEN MOVIE</h1>
+       <nav>
+    <a href="index.html" class="active">Trang Chủ</a>
+    <a href="cotrang.html">Phim Trung Quốc</a>
+    <a href="canhan.html">Cá Nhân</a>
+</nav>
+		<div class="search-container">
+        <div class="search-box">
+            <input type="text" class="search-input" placeholder="Tìm tên phim, diễn viên...">
+            <button class="search-btn">🔍</button>
+        </div>
+    </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h2 style="font-size: 3rem; color: #2ecc71;">SIÊU PHẨM 2025</h2>
+            <p style="max-width: 500px; color: #ccc;">BẠCH NGUYỆT PHẠN TINH</p>
+        </section>
+
+       <h2 class="section-title">Phổ Biến Hiện Nay</h2>
+        <div class="movie-grid">
+            <div class="movie-card">
+                <img src="wbl.jpg" alt="way back love">
+                <h3>Bảy Ngày Yêu Cuối</h3>
+                <a href="wbl.html" class="btn">  Xem Phim</a>
+            </div>
+			<div class="movie-card">
+                <img src="uhctt.jpg" alt="Ước Hẹn Cùng Trưởng Thành">
+                <h3>Ước Hẹn Cùng Trưởng Thành</h3>
+                <a href="uhctt.html" class="btn">  Xem Phim</a>
+            </div>
+			<div class="movie-card">
+                <img src="kacvpe.jpg" alt="Khi Anh Chạy Về Phía Em">
+                <h3>Khi Anh Chạy Về Phía Em</h3>
+                <a href="kacvpe.html" class="btn">  Xem Phim</a>
+            </div>
+			<div class="movie-card">
+                <img src="2521.jpg" alt=" Tuổi 25 Tuổi 21">
+                <h3>Tuổi 25 Tuổi 21</h3>
+                <a href="2521.html" class="btn">  Xem Phim</a>
+            </div>
+			<div class="movie-card">
+                <img src="llr.jpg" alt="Cõng Anh Mà Chạy">
+                <h3>Cõng Anh Mà Chạy</h3>
+                <a href="llr.html" class="btn">  Xem Phim</a>
+            </div>
+			<div class="movie-card">
+                <img src="mhchbh.jpg" alt="Mùa Hè Của Hương Bạc Hà">
+                <h3>Mùa Hè Của Hương Bạc Hà</h3>
+                <a href="mhchbh.html" class="btn">  Xem Phim</a>
+            </div>
+			<div class="movie-card">
+                <img src="dtccnnmd.jpg" alt="Dưới Tán Cây Có Ngôi Nhà Mái Đỏ">
+                <h3>Dưới Tán Cây Có Ngôi Nhà Mái Đỏ</h3>
+                <a href="dtccnnmd.html" class="btn">  Xem Phim</a>
+            </div>
+			<div class="movie-card">
+                <img src="ksat.jpg" alt="Khách Sạn Ánh Trăng">
+                <h3>Khách Sạn Ánh Trăng</h3>
+                <a href="ksat.html" class="btn">  Xem Phim</a>
+            </div>
+            </div>
+<section class="cast-section">
+    <h2 class="section-title">Ngôi Sao Nổi Bật</h2>
+    <div class="cast-grid">
+        <div class="cast-card">
+            <div class="cast-img-container">
+                <img src="hmh.jpg" alt="Hầu Minh Hạo">
+            </div>
+            <p class="cast-name">Hầu Minh Hạo</p>
+        </div>
+
+        <div class="cast-card">
+            <div class="cast-img-container">
+                <img src="bl.jpg" alt="Bạch Lộc">
+            </div>
+            <p class="cast-name">Bạch Lộc</p>
+        </div>
+ <div class="cast-card">
+            <div class="cast-img-container">
+                <img src="lsk.jpg" alt="Lee SungKyung">
+            </div>
+            <p class="cast-name">Lee SungKyung</p>
+        </div>
+		 <div class="cast-card">
+            <div class="cast-img-container">
+                <img src="dgt.jpg" alt="Điền Gia Thụy">
+            </div>
+            <p class="cast-name">Điền Gia Thụy</p>
+        </div>
+		 <div class="cast-card">
+            <div class="cast-img-container">
+                <img src="njh.jpg" alt="Nam Joo Hyuk">
+            </div>
+            <p class="cast-name">Nam Joo Hyuk</p>
+        </div>
+		 <div class="cast-card">
+            <div class="cast-img-container">
+                <img src="ldh.jpg" alt="Lư Dục Hiểu">
+            </div>
+            <p class="cast-name">Lư Dục Hiểu</p>
+        </div>
+		 <div class="cast-card">
+            <div class="cast-img-container">
+                <img src="mtn.jpg" alt="Mạnh Tử Nghĩa">
+            </div>
+            <p class="cast-name">Mạnh Tử Nghĩa</p>
+        </div>
+        </div>
+</section>
+<section class="upcoming-section container">
+    <h2 class="section-title">🎬 Siêu Phẩm Sắp Chiếu</h2>
+    <div class="upcoming-landscape-grid">
+        
+        <div class="landscape-card">
+            <div class="landscape-img-wrapper">
+                <img src="thtt.jpg" alt="Poster Thành Hà Thể Thống">
+                <span class="landscape-date">16/2/2026</span>
+            </div>
+            <div class="landscape-info">
+                <h4>Thành Hà Thể Thống</h4>
+                <p>Cổ Trang • Ngôn Tình</p>
+            </div>
+        </div>
+
+        <div class="landscape-card">
+            <div class="landscape-img-wrapper">
+                <img src="lgt.jpg" alt="Poster Lâm Giang Tiên">
+                <span class="landscape-date">10/02/2026</span>
+            </div>
+            <div class="landscape-info">
+                <h4>Lâm Giang Tiên</h4>
+                <p>Tình Cảm • Tiên Hiệp</p>
+            </div>
+        </div>
+
+        <div class="landscape-card">
+            <div class="landscape-img-wrapper">
+                <img src="bkmm.jpg" alt="Poster Bảy Kiếp May Mắn">
+                <span class="landscape-date">Sắp Ra Mắt</span>
+            </div>
+            <div class="landscape-info">
+                <h4>Bảy Kiếp May Mắn</h4>
+                <p>Huyền Huyễn • Tình Cảm</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+<section class="ost-section container">
+    <h2 class="section-title">🎵 Những Bản OST Của Thời Đại</h2>
+    <div class="ost-container">
+        <div class="ost-item">
+            <div class="ost-rank">01</div>
+            <img src="httd2.jpg" alt="OST Hoài Thủy Trúc Đình" class="ost-thumb">
+            <div class="ost-details">
+                <span class="ost-song">Như Yên</span>
+                <span class="ost-movie">Hoài Thủy Trúc Đình • Trương Bích Thần</span>
+            </div>
+            <div class="ost-play">
+                <button class="play-btn">▶</button>
+            </div>
+        </div>
+
+        <div class="ost-item">
+            <div class="ost-rank">02</div>
+            <img src="tdht.jpg" alt="OST Tiên Đài Hữu Thụ" class="ost-thumb">
+            <div class="ost-details">
+                <span class="ost-song">Nhất Thụ Song Nhân</span>
+                <span class="ost-movie">Tiên Đài Hữu Thụ • Viên Á Duy</span>
+            </div>
+            <div class="ost-play">
+                <button class="play-btn">▶</button>
+            </div>
+        </div>
+
+        <div class="ost-item">
+            <div class="ost-rank">03</div>
+            <img src="tddhntk.jpg" alt="OST Thiên Đóa Đào Hoa Nhất Thế Khai" class="ost-thumb">
+            <div class="ost-details">
+                <span class="ost-song">Đào Hoa Thiên Đóa</span>
+                <span class="ost-movie">Thiên Đóa Đào Hoa Nhất Thế Khai • Diệp Huyền Thanh</span>
+            </div>
+            <div class="ost-play">
+                <button class="play-btn">▶</button>
+            </div>
+        </div>
+		<div class="ost-item">
+            <div class="ost-rank">04</div>
+            <img src="tntm.jpg" alt="OST Trường Nguyệt Tẫn Minh" class="ost-thumb">
+            <div class="ost-details">
+                <span class="ost-song">Hay Là Chúng Ta Cứ Như Vậy Một Vạn Năm</span>
+                <span class="ost-movie">Trường Nguyệt Tẫn Minh • Hoàng Tiêu Vân</span>
+            </div>
+            <div class="ost-play">
+                <button class="play-btn">▶</button>
+            </div>
+        </div>
+		<div class="ost-item">
+            <div class="ost-rank">05</div>
+            <img src="vdth2.jpg" alt="OST Vĩnh Dạ Tinh Hà" class="ost-thumb">
+            <div class="ost-details">
+                <span class="ost-song">Chăm Chú</span>
+                <span class="ost-movie">Vĩnh Dạ Tinh Hà • Vương Tâm Lăng</span>
+            </div>
+            <div class="ost-play">
+                <button class="play-btn">▶</button>
+            </div>
+        </div>
+    </div>
+</section>
+        <footer>
+            <p>&copy; 2026 GreenMovie Studio. All rights reserved.</p>
+        </footer>
+    </main>
+	
+<details class="smart-chat">
+    <summary>
+        <div class="chat-bubble">
+            <span class="icon">💬</span>
+            <span class="text">Chat ngay</span>
+        </div>
+    </summary>
+    
+    <div class="chat-window">
+        <div class="chat-header">🎬 MovieGreen Bot</div>
+        <div class="chat-body" id="chat-body">
+            <div class="msg bot">Bạn đang tìm cảm hứng xem phim gì?</div>
+        </div>
+        
+        <div class="quick-replies">
+            <button onclick="autoReply('Phim đang hot 🔥')">Phim đang hot 🔥</button>
+            <button onclick="autoReply('Phim buồn 💧')">Phim buồn 💧</button>
+            <button onclick="autoReply('Lịch chiếu hôm nay 📅')">Lịch chiếu 📅</button>
+        </div>
+    </div>
+</details>
+<script>
+function autoReply(userChoice) {
+    const chatBody = document.getElementById('chat-body');
+
+    // 1. Hiện tin nhắn của bạn
+    const userDiv = document.createElement('div');
+    userDiv.className = 'msg user';
+    userDiv.innerText = userChoice;
+    chatBody.appendChild(userDiv);
+
+    // 2. Phản hồi tự động
+    setTimeout(() => {
+        const botDiv = document.createElement('div');
+        botDiv.className = 'msg bot';
+        
+        if (userChoice.includes('hot')) {
+            botDiv.innerText = "🔥 'Cõng Anh Mà Chạy' và 'Lâm Giang Tiên' đang được xem nhiều nhất đó!";
+        } else if (userChoice.includes('buồn')) {
+            botDiv.innerText = "💧 Chuẩn bị khăn giấy nhé, 'Thiên Địa Kiếm Tâm' hoặc 'Tuổi 25 Tuổi 21' sẽ làm bạn khóc hết nước mắt.";
+        } else {
+            botDiv.innerText = "📅 Lịch chiếu phim mới sẽ được cập nhật vào 20h mỗi ngày trên web nhé!";
+        }
+        
+        chatBody.appendChild(botDiv);
+        chatBody.scrollTop = chatBody.scrollHeight;
+    }, 600);
+}
+</script>
+</body>
+</html>
